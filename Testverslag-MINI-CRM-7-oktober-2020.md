@@ -1,4 +1,3 @@
-# Testverslag MINI-CRM 7 oktober 2020
 ## Ik open de applicatie mini-crm.tiltshiftapps.nl
 * probleem: titel "servicentrum" moet zijn "service centrum"
 ## Ik voer een naam in
